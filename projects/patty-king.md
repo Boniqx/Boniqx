@@ -1,4 +1,4 @@
-[← Bon Andre Opina](../README.md)
+[← Bon Andre Opina](../README.md) &nbsp; · &nbsp; [Patty King source](https://github.com/Boniqx/patty-king)
 
 # Patty King
 

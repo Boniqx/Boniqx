@@ -1,4 +1,4 @@
-[← Bon Andre Opina](../README.md)
+[← Bon Andre Opina](../README.md) &nbsp; · &nbsp; [Agent source](https://github.com/Boniqx/full-stack-lab/tree/main/src/lib/agents)
 
 # Three AI agent demos
 
