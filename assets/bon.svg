@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-labelledby="title desc">
+  <title id="title">Bon Andre Opina · Full-stack developer</title>
+  <desc id="desc">Blue and green isometric layers connect to a floating code tile.</desc>
+  <defs>
+    <linearGradient id="navy" x2="1" y2=".5">
+      <stop stop-color="#061e34"/><stop offset="1" stop-color="#073755"/>
+    </linearGradient>
+    <linearGradient id="top" x2=".8" y2="1">
+      <stop stop-color="#52e6c5"/><stop offset="1" stop-color="#0fb9a1"/>
+    </linearGradient>
+    <linearGradient id="mid" x2="1" y2=".4">
+      <stop stop-color="#1265a8"/><stop offset="1" stop-color="#0a4671"/>
+    </linearGradient>
+    <pattern id="grid" width="58" height="32" patternUnits="userSpaceOnUse">
+      <path d="M0 0L58 32M0 32L58 0" stroke="#4f9ab6" stroke-width="1" opacity=".25"/>
+      <circle cx="29" cy="16" r="1.9" fill="#76c5d4" opacity=".38"/>
+    </pattern>
+    <linearGradient id="fade"><stop stop-color="#fff" stop-opacity="0"/><stop offset=".52" stop-color="#fff"/></linearGradient>
+    <mask id="screen"><rect x="605" y="0" width="595" height="340" fill="url(#fade)"/></mask>
+    <path id="slab" d="M-129 -8L-14 -71Q0 -79 14 -71L129 -8Q144 0 129 8L14 71Q0 79 -14 71L-129 8Q-144 0 -129 -8Z"/>
+    <path id="edge" d="M-136 0V15Q-136 20 -129 24L-14 87Q0 95 14 87L129 24Q136 20 136 15V0L0 74Z"/>
+    <clipPath id="frame"><rect width="1200" height="340" rx="23"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="340" fill="url(#navy)"/>
+    <rect width="1200" height="340" fill="url(#grid)" mask="url(#screen)"/>
+    <g font-family="Arial, Helvetica, sans-serif">
+      <g transform="translate(61 63)">
+        <path fill="#ffda50" d="M0 0h18v18H0z"/><path fill="#48ddba" d="M25 0h18v18H25z"/><path fill="#5fbcff" d="M50 0h18v18H50z"/>
+        <text x="88" y="17" font-size="23" fill="#b4d5e6" letter-spacing="2">BONIQX</text>
+      </g>
+      <text x="57" y="175" fill="#ffffff" font-size="77" letter-spacing="-3.9" font-weight="700">Bon Andre Opina</text>
+      <text x="61" y="235" fill="#64eccd" font-size="36" font-weight="600" letter-spacing="-.9">Full-stack developer</text>
+      <text x="62" y="281" fill="#c1dbe7" font-size="24">AI agents  ·  Web applications  ·  3D commerce</text>
+    </g>
+    <g fill="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M633 244L753 178L804 206L953 124L882 85L1092 -31" stroke="#68d7fc"/>
+      <path d="M650 41L804 126L848 102L1137 261L1210 221" stroke="#3abbaf"/>
+      <path d="M794 355L1066 205L1025 182L1169 103" stroke="#fadd62"/>
+      <path d="M650 281L701 253L778 295L821 271M1040 91L1137 38L1215 81" stroke="#7cc8e7" stroke-dasharray="5 9"/>
+      <g fill="#072f47"><circle cx="753" cy="178" r="7" stroke="#7cd9fb"/><circle cx="1137" cy="261" r="7" stroke="#4cf3bb"/><circle cx="1169" cy="103" r="7" stroke="#ffdb49"/></g>
+    </g>
+    <g transform="translate(930 105)" stroke-width="2" stroke-linejoin="round">
+      <use href="#slab" y="154" fill="#011d32" opacity=".5"/>
+      <g transform="translate(0 120)" stroke="#69cbff">
+        <use href="#edge" fill="#082e4b"/><use href="#slab" fill="#0a4c78"/>
+        <path d="M-107 19L0 76L107 19" stroke="#b4e9ff" fill="none"/>
+        <path d="M31 71L73 48" stroke="#8bd8ff" stroke-width="4" stroke-linecap="round"/>
+      </g>
+      <g transform="translate(0 60)" stroke="#7fd7ff">
+        <use href="#edge" fill="#064674"/><use href="#slab" fill="url(#mid)"/>
+        <path d="M-95 34L-52 57" stroke="#ffe04f" stroke-width="5" stroke-linecap="round"/>
+        <path d="M-136 -61V0M136 -61V0M0 77V136M0 17V76" stroke="#77d7ff" stroke-dasharray="3 6"/>
+      </g>
+      <use href="#edge" fill="#088f86" stroke="#67f5cf"/><use href="#slab" fill="url(#top)" stroke="#91ffdc"/>
+      <path d="M-30 -23L-73 0L-30 23M30 -23L73 0L30 23M10 -32L-10 32" stroke="#07364a" stroke-width="10" fill="none" stroke-linecap="round"/>
+      <g transform="translate(139 65) scale(.283)">
+        <use href="#edge" fill="#be9718" stroke="#ffe565" stroke-width="6"/><use href="#slab" fill="#ffdc4f"/>
+      </g>
+      <g transform="translate(-165 25) scale(.16)">
+        <use href="#edge" fill="#046088" stroke="#8adcff" stroke-width="8"/><use href="#slab" fill="#82dcff"/>
+      </g>
+    </g>
+  </g>
+</svg>
